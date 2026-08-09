@@ -1,0 +1,10 @@
+# Playwright MCP artifacts (screenshots, snapshots, session .md, browser profile)
+mcp ss/
+
+# dependencies & build output
+node_modules/
+dist/
+
+# local env overrides
+.env.local
+.env.*.local

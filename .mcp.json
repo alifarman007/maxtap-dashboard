@@ -1,0 +1,16 @@
+{
+  "mcpServers": {
+    "playwright": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@playwright/mcp@latest",
+        "--output-dir",
+        "mcp ss",
+        "--user-data-dir",
+        "mcp ss/browser-profile",
+        "--save-session"
+      ]
+    }
+  }
+}
